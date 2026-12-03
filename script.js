@@ -32,3 +32,14 @@ updateCountdown();
 setInterval(updateCountdown, 1000);
 menuBtn?.addEventListener('click',()=>menuBtn.setAttribute('aria-expanded',String(nav.classList.contains('open'))));
 nav?.querySelectorAll('a').forEach(a=>a.addEventListener('click',()=>menuBtn?.setAttribute('aria-expanded','false')));
+
+// Retain a readable sponsor link if the externally hosted logo cannot load.
+const presentingLogo = document.querySelector('.presenting-logo');
+function showSponsorFallback(){
+  if(!presentingLogo) return;
+  presentingLogo.hidden = true;
+  const fallback = document.querySelector('.presenting-logo-fallback');
+  if(fallback) fallback.hidden = false;
+}
+presentingLogo?.addEventListener('error',showSponsorFallback);
+if(presentingLogo?.complete && !presentingLogo.naturalWidth) showSponsorFallback();

@@ -28,3 +28,9 @@
 
 /* Version 7: balance the two schedule columns around the divider */
 @media (min-width:901px){#dates .timeline>div:first-child{text-align:right}#dates .timeline>div:last-child{text-align:left}}
+
+/* Version 8: preserve the paired match schedule and center the banquet below. */
+#dates .timeline>div:nth-child(2){border-right:0}
+#dates .timeline>div.banquet{grid-column:1/-1;text-align:center;border-top:1px solid var(--line);border-right:0}
+@media(min-width:901px){#dates .timeline>div:nth-child(2){text-align:left}}
+@media(max-width:900px){#dates .timeline>div:nth-child(2){border-bottom:0}}

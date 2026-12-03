@@ -25,3 +25,6 @@
 .presenting-link:hover .presenting-url{color:#fff}
 #dates .timeline{grid-template-columns:repeat(2,minmax(0,1fr))}
 @media(max-width:900px){#dates .timeline{grid-template-columns:1fr}.presenting-sponsor{padding:30px 5vw}.presenting-logo-plate{width:160px;height:160px}}
+
+/* Version 7: balance the two schedule columns around the divider */
+@media (min-width:901px){#dates .timeline>div:first-child{text-align:right}#dates .timeline>div:last-child{text-align:left}}

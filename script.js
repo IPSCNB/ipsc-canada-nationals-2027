@@ -33,10 +33,15 @@ setInterval(updateCountdown, 1000);
 menuBtn?.addEventListener('click',()=>menuBtn.setAttribute('aria-expanded',String(nav.classList.contains('open'))));
 nav?.querySelectorAll('a').forEach(a=>a.addEventListener('click',()=>menuBtn?.setAttribute('aria-expanded','false')));
 
-// Retain a readable sponsor link if the externally hosted logo cannot load.
+// Prefer the locally hosted sponsor logo; retain the existing image and text as fallbacks.
 const presentingLogo = document.querySelector('.presenting-logo');
 function showSponsorFallback(){
   if(!presentingLogo) return;
+  if(presentingLogo.dataset.fallbackSrc && presentingLogo.dataset.fallbackAttempted !== 'true'){
+    presentingLogo.dataset.fallbackAttempted = 'true';
+    presentingLogo.src = presentingLogo.dataset.fallbackSrc;
+    return;
+  }
   presentingLogo.hidden = true;
   const fallback = document.querySelector('.presenting-logo-fallback');
   if(fallback) fallback.hidden = false;

@@ -15,7 +15,7 @@
 .presenting-sponsor{padding:38px 5vw 42px;text-align:center;background:linear-gradient(180deg,#08090d,#10131a);border-bottom:1px solid var(--line)}
 .presenting-sponsor h2{margin:0 0 19px;font-family:'Barlow Condensed',sans-serif;font-size:clamp(27px,4vw,42px);font-weight:700;letter-spacing:.04em;color:var(--text)}
 .presenting-link{display:inline-flex;flex-direction:column;align-items:center;gap:10px;max-width:100%;border-radius:12px}
-.presenting-logo-plate{display:grid;place-items:center;width:190px;height:190px;padding:15px;background:#fff;border-radius:12px;box-shadow:0 8px 25px #0006}
+.presenting-logo-plate{display:grid;place-items:center;width:min(280px,80vw);aspect-ratio:1;height:auto;padding:18px;background:#fff;border-radius:12px;box-shadow:0 8px 25px #0006}
 .presenting-logo{display:block;width:100%;height:100%;object-fit:contain}
 .presenting-logo[hidden],.presenting-logo-fallback[hidden]{display:none}
 .presenting-logo-fallback{font-family:'Barlow Condensed',sans-serif;font-size:38px;font-weight:800;color:#111}
@@ -24,7 +24,7 @@
 .presenting-url{color:var(--muted);font-size:13px;text-decoration:underline;text-underline-offset:3px}
 .presenting-link:hover .presenting-url{color:#fff}
 #dates .timeline{grid-template-columns:repeat(2,minmax(0,1fr))}
-@media(max-width:900px){#dates .timeline{grid-template-columns:1fr}.presenting-sponsor{padding:30px 5vw}.presenting-logo-plate{width:160px;height:160px}}
+@media(max-width:900px){#dates .timeline{grid-template-columns:1fr}.presenting-sponsor{padding:30px 5vw}.presenting-logo-plate{width:min(220px,75vw);height:auto}}
 
 /* Version 7: balance the two schedule columns around the divider */
 @media (min-width:901px){#dates .timeline>div:first-child{text-align:right}#dates .timeline>div:last-child{text-align:left}}

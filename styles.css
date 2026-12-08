@@ -34,3 +34,11 @@
 #dates .timeline>div.banquet{grid-column:1/-1;text-align:center;border-top:1px solid var(--line);border-right:0}
 @media(min-width:901px){#dates .timeline>div:nth-child(2){text-align:left}}
 @media(max-width:900px){#dates .timeline>div:nth-child(2){border-bottom:0}}
+
+/* Mobile schedule alignment and fixed-header anchor clearance */
+@media(max-width:900px){
+  .section{scroll-margin-top:110px}
+  #dates .timeline>div{ text-align:center; padding:20px 16px; }
+  #dates .timeline strong{font-size:30px;margin:6px 0 0;}
+  #dates .timeline time{font-size:clamp(13px,3.8vw,16px);}
+}
